@@ -1,0 +1,15 @@
+# Datatypes (KEYWORD1)
+EEPROM_24xx025	KEYWORD1
+ByteRef	KEYWORD1
+
+# Methods and Functions (KEYWORD2)
+begin	KEYWORD2
+length	KEYWORD2
+read	KEYWORD2
+readUid	KEYWORD2
+write	KEYWORD2
+update	KEYWORD2
+erase	KEYWORD2
+get	KEYWORD2
+put	KEYWORD2
+uid	KEYWORD2
